@@ -224,6 +224,7 @@ watch([formula], renderMathJax)
     v-model="fontSize"
     class="fontSize"
     @blur="processSvgStyles()"
+    @keydown.enter="(processSvgStyles(), $event.target.blur(), $event.preventDefault())"
     :title="`字体大小:${fontSize}px`"
   />
   <label>

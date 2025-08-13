@@ -6,9 +6,10 @@ export const Symbols = [
     DropDownTitle: '希腊',
     TitleCaseLetters: [
       {
-        title: '小写LowerCase',
+        title: '希腊符号',
         case: 'lower',
         letters: {
+          // 小写希腊字母
           alpha: '\\alpha', // α
           beta: '\\beta', // β
           gamma: '\\gamma', // γ
@@ -39,6 +40,19 @@ export const Symbols = [
           chi: '\\chi', // χ
           psi: '\\psi', // ψ
           omega: '\\omega', // ω
+
+          // 大写希腊字母
+          Gamma: '\\Gamma', // Γ
+          Delta: '\\Delta', // Δ
+          Theta: '\\Theta', // Θ
+          Lambda: '\\Lambda', // Λ
+          Xi: '\\Xi', // Ξ
+          Pi: '\\Pi', // Π
+          Sigma: '\\Sigma', // Σ
+          Upsilon: '\\Upsilon', // Υ
+          Phi: '\\Phi', // Φ
+          Psi: '\\Psi', // Ψ
+          Omega: '\\Omega', // Ω
         },
       },
     ],
