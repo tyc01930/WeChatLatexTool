@@ -12,7 +12,6 @@ export default defineConfig({
   build: {
     // 输出目录
     outDir: 'dist',
-
     // 禁用代码分割和哈希文件名
     rollupOptions: {
       input: {

@@ -341,7 +341,7 @@ onUnmounted(() => {
 .color-grid {
   display: flex;
   flex-wrap: wrap;
-  gap: @spacing-sm;
+  gap: 1.5px;
 
   .color-item {
     width: @color-item-size;

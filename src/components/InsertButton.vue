@@ -83,15 +83,18 @@ const splitAndInsertAtCursor = () => {
     const textAfter = originalText.substring(textOffset)
     //紧跟文本是span 并且前后加上空格
     // 创建新的span元素（前半部分）
-    const spanBefore = window.parent.document.createElement('span')
-    spanBefore.setAttribute('leaf', '')
+    // const spanBefore = window.parent.document.createElement('span')
+    // spanBefore.setAttribute('leaf', '')
+    const spanBefore = window.parent.document.createElement('p')
     spanBefore.textContent = textBefore
     // 创建新的span元素（插入svg）
     const newSpan = window.parent.document.createElement('span')
-    newSpan.innerHTML = '&nbsp;' + svgCode.value + '&nbsp;'
+    // newSpan.innerHTML = '&nbsp;' + svgCode.value + '&nbsp;'
+    newSpan.innerHTML = svgCode.value
     // 创建新的span元素（后半部分）
-    const spanAfter = window.parent.document.createElement('span')
-    spanAfter.setAttribute('leaf', '')
+    // const spanAfter = window.parent.document.createElement('span')
+    // spanAfter.setAttribute('leaf', '')
+    const spanAfter = window.parent.document.createElement('p')
     spanAfter.textContent = textAfter
     // 替换原span元素
     leafSpan.parentNode.replaceChild(spanBefore, leafSpan)
@@ -121,9 +124,11 @@ button {
   border-radius: 4px;
   transition: background 0.3s ease;
   cursor: pointer;
+
   &:hover {
     background: #fd480b;
   }
+
   &:active {
     background: #fc3f00;
   }
